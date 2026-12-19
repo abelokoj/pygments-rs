@@ -108,4 +108,6 @@ It writes `data/lexers/*.json`, `data/analyse.json`, `data/styles.json`, `data/r
 
 ## License
 
-BSD-2-Clause, the same as Pygments. See [LICENSE](LICENSE).
+BSD-2-Clause, the same as Pygments. `pygments-rs` is a Rust port of Pygments; its converted lexer,
+token, and style data (`data/`, `src/generated/`) and hand-ported code are derived from Pygments.
+See [LICENSE](LICENSE).
